@@ -1,0 +1,22 @@
+<h2>Contact Us</h2>
+
+<form>
+  <!-- ❌ Label not linked to input -->
+  <label>Email</label>
+  <input type="email" id="email" />
+
+  <!-- ❌ Poor button label -->
+  <button>Click</button>
+
+  <!-- ❌ Non-semantic interactive div -->
+  <div
+    (click)="submit()"
+    tabindex="0"
+    style="cursor: pointer; margin-top: 10px; background-color: #ddd; padding: 10px;"
+  >
+    Send
+  </div>
+
+  <!-- ❌ Informative image with no alt -->
+  <img src="assets/map.jpg" />
+</form>
