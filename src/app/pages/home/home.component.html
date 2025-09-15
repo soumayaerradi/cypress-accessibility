@@ -1,20 +1,37 @@
-<h1>Welcome</h1>
+<div class="home-wrapper">
+  <header>
+    <img src="assets/banner.png" class="banner" />
 
-<!-- ❌ Missing alt -->
-<img src="assets/banner.png" class="banner" />
+    <h1>Welcome</h1>
+    <h4>Build fast, secure and elegant apps.</h4>
+  </header>
 
-<!-- ❌ Button with no accessible name -->
-<button class="icon-button">
-  <i class="material-icons">search</i>
-</button>
+  <section class="features">
+    <h2>Features</h2>
+    <ul>
+      <li>⚡ Performance</li>
+      <li>🔐 Security</li>
+      <li>🌱 Lightweight</li>
+    </ul>
+  </section>
 
-<!-- ❌ Heading skips levels -->
-<h4>Features</h4>
-<ul>
-  <li>Fast</li>
-  <li>Secure</li>
-  <li>Lightweight</li>
-</ul>
+  <section class="actions">
+    <button>
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+        <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+      </svg>
+    </button>
 
-<!-- ❌ Vague link -->
-<p><a href="/contact">Click here</a> to contact us.</p>
+    <button class="open-dialog-btn" (click)="openModal()">Open Dialog</button>
+  </section>
+
+  @if (showModal) {
+    <app-modal (close)="closeModal()"></app-modal>
+  }
+
+  <footer>
+    <p>
+      <a href="/contact">Click here</a> to reach our team.
+    </p>
+  </footer>
+</div>

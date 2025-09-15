@@ -11,3 +11,14 @@ describe('Contact page accessibility', () => {
     cy.testA11y();
   });
 });
+
+describe('Custom modal accessibility', () => {
+  it('should show the modal and check for a11y violations', () => {
+    cy.visit('/home');
+
+    cy.contains('Open Dialog').click();
+    cy.get('[role="dialog"]').should('be.visible');
+
+    cy.testA11y('[role="dialog"]');
+  });
+});
